@@ -1,0 +1,43 @@
+type,id,name,priceSmall,priceMedium,priceLarge,category,available
+COFFEE_ONE_SIZE,ESPRESSO,Espresso,3.00,3.00,3.00,,true
+COFFEE_ONE_SIZE,ESPRESSO_MACCHIATO,Espresso Macchiato,3.75,4.75,5.75,,true
+COFFEE,LATTE,Latte,4.50,5.50,6.50,,true
+COFFEE_ONE_SIZE,ESPRESSO_CON_PANNA,Espresso Con Panna,3.75,3.75,3.75,,true
+COFFEE,FLAT_WHITE,Flat White,4.50,5.50,6.50,,true
+COFFEE,MOCHA,Mocha,5.00,6.00,7.00,,true
+COFFEE,AMERICANO,Americano,3.75,4.75,5.75,,true
+COFFEE,CAPPUCINO,Cappucino,4.25,5.25,6.25,,true
+COFFEE,IRISH,Irish Coffee,5.00,6.00,7.00,,true
+COFFEE,COLD_BREW,Cold Brew,4.75,5.75,6.75,,true
+COFFEE,CAFE_AU_LAIT,Cafe au Lait,4.00,5.00,6.00,,true
+COFFEE_ONE_SIZE,CORTADO,Cortado,4.30,4.30,4.30,,true
+COFFEE,RED_EYE,Red Eye,4.25,5.25,6.25,,true
+COFFEE_ONE_SIZE,AFFOGATO,Affogato,5.50,5.50,5.50,,true
+COFFEE_ONE_SIZE,ROMANO,Romano,5.00,5.00,5.00,,true
+COFFEE,GALAO,Galão,4.25,5.25,6.25,,true
+COFFEE,BLACK,Black Coffee,3.00,4.00,5.00,,true
+ADDON,vanilla,Vanilla Syrup,0.00,,,REGULAR,true
+ADDON,caramel,Caramel Syrup,0.00,,,REGULAR,true
+ADDON,hazelnut,Hazelnut Syrup,0.00,,,REGULAR,true
+ADDON,lavender,Lavender Syrup,0.00,,,REGULAR,true
+ADDON,brown_sugar,Brown Sugar Syrup,0.00,,,REGULAR,true
+ADDON,maple,Maple Syrup,0.00,,,REGULAR,true
+ADDON,extra_shot,Extra Espresso Shot,0.80,,,PREMIUM,true
+ADDON,oat_milk,Oat Milk,0.80,,,PREMIUM,true
+ADDON,soy_milk,Soy Milk,0.80,,,PREMIUM,true
+ADDON,almond_milk,Almond Milk,0.80,,,PREMIUM,true
+ADDON,cold_foam,Cold Foam,0.80,,,PREMIUM,true
+ADDON,belgian_cacao,Belgian Cacao,0.80,,,PREMIUM,true
+ADDON,cardamom,Cardamom Syrup,0.80,,,PREMIUM,true
+ADDON,matcha_powder,Matcha Powder,0.80,,,PREMIUM,true
+ADDON,pistachio,Pistachio Syrup,0.80,,,PREMIUM,true
+PASTRY,croissant,Butter Croissant,3.50,,,,true
+PASTRY,muffin,Blueberry Muffin,2.75,,,,true
+PASTRY,scone,Cranberry Scone,3.00,,,,true
+PASTRY,cookie,Chocolate Chip Cookie,2.50,,,,true
+PASTRY,wagashi,Wagashi,4.00,,,,true
+TEA,green,Green Tea,3.50,4.50,14.00,,true
+TEA,chamomile,Chamomile,3.50,4.50,14.00,,true
+TEA,black,English Breakfast,3.50,4.50,13.50,,true
+TEA,oolong,Oolong,3.75,4.75,13.25,,true
+TEA,hojicha,Hojicha,3.75,4.75,14.00,,true

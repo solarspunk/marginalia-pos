@@ -1,0 +1,10 @@
+type,id,name,priceSmall,priceMedium,priceLarge,category,available
+ADDON,rose,Rose Syrup,0.80,,,PREMIUM,true
+ADDON,elderflower,Elderflower Syrup,0.80,,,PREMIUM,true
+ADDON,matcha,Matcha,0.80,,,PREMIUM,true
+ADDON,strawberry,Strawberry Syrup,0.80,,,PREMIUM,true
+ADDON,plum,Plum Syrup,0.80,,,PREMIUM,true
+PASTRY,sakura_mochi,Sakura Mochi,4.50,,,,true
+PASTRY,matcha_roll,Matcha Swiss Roll,5.00,,,,true
+TEA,sakura,Sakura Tea,4.00,6.00,15.00,,true
+TEA,yuzu,Yuzu Green Tea,4.25,5.25,15.25,,true
